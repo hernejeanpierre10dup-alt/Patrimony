@@ -1,10 +1,9 @@
 {
   "name": "Patrimony — Wealth & Retirement",
   "short_name": "Patrimony",
-  "description": "Your personal wealth and retirement command center.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f5f6f3",
-  "theme_color": "#14231c",
+  "background_color": "#f4f6f2",
+  "theme_color": "#14251d",
   "icons": []
 }
