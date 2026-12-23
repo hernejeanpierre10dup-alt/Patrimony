@@ -1,0 +1,234 @@
+.snapshots-info,
+.snapshots-user {
+  margin: 5px 0 14px;
+  color: #78867b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.snapshot-form {
+  display: grid;
+  gap: 11px;
+}
+
+.snapshot-form label {
+  display: grid;
+  gap: 5px;
+  color: #526157;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.snapshot-form input,
+.snapshot-form textarea {
+  width: 100%;
+  min-height: 36px;
+  padding: 8px 10px;
+  border: 1px solid #e0e7df;
+  border-radius: 6px;
+  background: white;
+  color: #26352b;
+  font-size: 11px;
+  text-align: left;
+}
+
+.snapshot-form textarea {
+  min-height: 62px;
+  resize: vertical;
+}
+
+.snapshot-save {
+  min-height: 38px;
+  border: 1px solid #315b43;
+  border-radius: 7px;
+  background: #315b43;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.snapshot-save:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.snapshot-item {
+  margin-top: 9px;
+  padding: 12px;
+  border: 1px solid #e6ebe4;
+  border-radius: 8px;
+  background: white;
+}
+
+.snapshot-item-head {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.snapshot-item-head strong {
+  color: #315b43;
+  font-size: 12px;
+}
+
+.snapshot-item time,
+.snapshot-item p {
+  color: #7d897f;
+  font-size: 9px;
+}
+
+.snapshot-item p {
+  margin: 8px 0 0;
+  line-height: 1.5;
+}
+
+.snapshot-item .snapshot-notes {
+  color: #526157;
+  overflow-wrap: anywhere;
+}
+
+.snapshot-page {
+  max-width: 760px;
+  margin-top: 16px;
+}
+
+.snapshot-summary h2 {
+  margin: 0;
+  font: 700 18px Manrope, sans-serif;
+}
+
+.snapshot-summary > p {
+  margin: 8px 0 0;
+  color: #849087;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.snapshot-values {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.snapshot-values > div {
+  display: grid;
+  gap: 7px;
+  padding: 14px;
+  border: 1px solid #e8ede7;
+  border-radius: 8px;
+  background: #f9fbf8;
+}
+
+.snapshot-values small {
+  color: #7c897f;
+  font-size: 10px;
+}
+
+.snapshot-values strong {
+  color: #315b43;
+  font: 700 16px Manrope, sans-serif;
+}
+
+.snapshot-summary .snapshots-user {
+  color: #526157;
+}
+
+.snapshot-form {
+  max-width: 500px;
+}
+
+.snapshot-form label span {
+  color: #879188;
+  font-weight: 400;
+}
+
+.snapshot-message {
+  font-size: 11px;
+}
+
+.snapshot-message.error {
+  color: #a33b32;
+}
+
+.snapshot-message.success {
+  color: #315b43;
+}
+
+.snapshot-list {
+  margin-top: 25px;
+  border-top: 1px solid #edf0ec;
+  padding-top: 4px;
+}
+
+@media (max-width: 760px) {
+  .shell {
+    padding-bottom: 64px;
+  }
+
+  .shell main {
+    padding-bottom: 64px;
+  }
+
+  .shell aside {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 15;
+    display: flex;
+    width: 100%;
+    height: 64px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    overflow-x: auto;
+    padding: 4px 5px;
+  }
+
+  .shell .brand,
+  .shell aside > small,
+  .shell .sidefoot {
+    display: none;
+  }
+
+  .shell aside > button {
+    display: flex;
+    min-width: 48px;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 6px 2px;
+    font-size: 8px;
+    white-space: nowrap;
+  }
+
+  .auth-widget {
+    top: 8px;
+    right: 12px;
+    bottom: auto;
+    left: auto;
+  }
+
+  .auth-card {
+    top: 50px;
+    right: 0;
+    bottom: auto;
+    left: auto;
+  }
+
+  header span {
+    display: none;
+  }
+
+  .snapshot-values {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .snapshot-values > div {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+}

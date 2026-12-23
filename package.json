@@ -6,15 +6,16 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "powershell": "pwsh -NoProfile -File ./scripts/patrimony.ps1"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
     "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^6.0.5",
-    "typescript": "^5.7.2",
+    "lucide-react": "^0.468.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "lucide-react": "^0.468.0"
-  },
-  "devDependencies": {}
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
 }

@@ -1,0 +1,172 @@
+.plan-intro {
+  margin: -5px 0 15px;
+  color: #849087;
+  font-size: 11px;
+}
+
+.plan-steps {
+  display: grid;
+  max-width: 900px;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.plan-step {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid #e8ede7;
+  border-radius: 10px;
+  background: white;
+}
+
+.plan-step-badge {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #edf3eb;
+  color: #315b43;
+}
+
+.plan-step-badge small {
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.plan-step-badge strong {
+  font: 700 16px Manrope, sans-serif;
+}
+
+.plan-step-content > h3 {
+  margin: 0 0 5px;
+  font-size: 15px;
+}
+
+.plan-step-content > p {
+  margin: 0;
+  color: #849087;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.plan-step-details {
+  display: grid;
+  gap: 11px;
+  margin-top: 15px;
+}
+
+.plan-highlight {
+  display: grid;
+  gap: 4px;
+}
+
+.plan-highlight small,
+.projection-card small {
+  color: #7c897f;
+  font-size: 9px;
+}
+
+.plan-highlight strong {
+  color: #315b43;
+  font: 700 18px Manrope, sans-serif;
+}
+
+.plan-list {
+  display: grid;
+}
+
+.plan-list-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 9px 0;
+  border-bottom: 1px solid #edf0ec;
+  color: #526157;
+  font-size: 10px;
+}
+
+.plan-list-row b {
+  color: #26352b;
+}
+
+.plan-step .outline {
+  width: fit-content;
+}
+
+.reserve-target {
+  display: flex;
+  max-width: 330px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #526157;
+  font-size: 10px;
+}
+
+.reserve-target span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #819084;
+}
+
+.reserve-target input {
+  width: 140px;
+  padding: 8px;
+  border: 1px solid #e2e8e1;
+  border-radius: 6px;
+  background: white;
+  color: #27392c;
+}
+
+.plan-caveat {
+  max-width: 650px;
+  font-size: 9px !important;
+}
+
+.projection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.projection-card {
+  display: grid;
+  gap: 7px;
+  padding: 12px;
+  border: 1px solid #e8ede7;
+  border-radius: 7px;
+  background: #f9fbf8;
+}
+
+.projection-card strong {
+  color: #315b43;
+  font: 700 14px Manrope, sans-serif;
+}
+
+@media (max-width: 760px) {
+  .plan-step {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .plan-step-badge {
+    width: 38px;
+    height: 38px;
+  }
+
+  .plan-step-badge strong {
+    font-size: 13px;
+  }
+
+  .projection-grid {
+    grid-template-columns: 1fr;
+  }
+}
