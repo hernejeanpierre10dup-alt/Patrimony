@@ -1,7 +1,7 @@
 {
   "name": "Patrimony — Wealth & Retirement",
   "short_name": "Patrimony",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#f4f6f2",
   "theme_color": "#14251d",
