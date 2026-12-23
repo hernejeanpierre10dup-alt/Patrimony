@@ -36,3 +36,8 @@ For production, configure the same environment variables in your hosting provide
 - No trades, transfers, or purchases can be placed.
 - Retirement values are hypothetical illustrations, not forecasts or guarantees. Patrimony is not financial, tax, or investment advice.
 - New accounts start empty; enter your own verified values.
+
+## RAHTS research module
+
+The repository also includes a standalone Python trading research prototype
+under `rahts/`. Run `python3 -m rahts.cli` and see `rahts/README.md`.
