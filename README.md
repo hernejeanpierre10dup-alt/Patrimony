@@ -15,7 +15,7 @@ A responsive personal wealth and retirement dashboard with account sign-in and p
 1. Create a Supabase project at https://supabase.com/dashboard.
 2. In project settings, copy the **Project URL** and **publishable key**.
 3. Copy `.env.example` to `.env.local` in the project root and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.
-4. In Supabase **SQL Editor**, run `supabase/migrations/202612180001_create_wealth_snapshots.sql`.
+4. In Supabase **SQL Editor**, run the migration files in `supabase/migrations` in date order. The second migration safely renames the original `data` column to `snapshot` for existing databases; it leaves databases that already have `snapshot` unchanged.
 5. In Supabase **Authentication → URL Configuration**, set your local site URL to `http://localhost:5173` and add your production URL to the redirect allow list. Configure email confirmation and password policies before launch.
 6. Run:
    ```bash

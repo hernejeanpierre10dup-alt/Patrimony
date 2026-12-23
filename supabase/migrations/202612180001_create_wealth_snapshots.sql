@@ -1,9 +1,9 @@
 -- One private JSON snapshot per authenticated user.
 create table if not exists public.wealth_snapshots (
   user_id uuid primary key references auth.users(id) on delete cascade,
-  data jsonb not null default '{}'::jsonb,
+  snapshot jsonb not null default '{}'::jsonb,
   updated_at timestamptz not null default now(),
-  constraint wealth_snapshots_data_is_object check (jsonb_typeof(data) = 'object')
+  constraint wealth_snapshots_snapshot_is_object check (jsonb_typeof(snapshot) = 'object')
 );
 
 alter table public.wealth_snapshots enable row level security;
