@@ -6,6 +6,26 @@ create table if not exists public.wealth_snapshots (
   constraint wealth_snapshots_snapshot_is_object check (jsonb_typeof(snapshot) = 'object')
 );
 
+-- Upgrade databases created with the earlier "data" column name.
+do $$
+begin
+  if exists (
+    select 1
+    from information_schema.columns
+    where table_schema = 'public'
+      and table_name = 'wealth_snapshots'
+      and column_name = 'data'
+  ) and not exists (
+    select 1
+    from information_schema.columns
+    where table_schema = 'public'
+      and table_name = 'wealth_snapshots'
+      and column_name = 'snapshot'
+  ) then
+    alter table public.wealth_snapshots rename column data to snapshot;
+  end;
+end $$;
+
 alter table public.wealth_snapshots enable row level security;
 
 -- No public/anonymous access. A signed-in user can only read and write their own row.
